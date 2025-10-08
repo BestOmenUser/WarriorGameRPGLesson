@@ -1,0 +1,22 @@
+// LYQ All Rights Reserved
+
+#pragma once
+
+#include "CoreMinimal.h"
+#include "Components/Combat/PawnCombatComponent.h"
+#include "EnemyCombatComponent.generated.h"
+
+/**
+ * 
+ */
+UCLASS()
+class WARRIORGAME_API UEnemyCombatComponent : public UPawnCombatComponent
+{
+	GENERATED_BODY()
+
+public:
+	virtual void OnHitTargetActor(AActor* HitActor);
+	virtual void OnWeaponPulledFromTargetActor(AActor* InteractedActor);
+protected:
+	virtual void ToggleBodyCollisionBoxCollision(bool bShouldEnable,EToggleDamageTypeType ToggleDamageType) override;
+};

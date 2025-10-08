@@ -1,0 +1,24 @@
+#pragma once
+
+
+namespace Debug {
+	void static Print(const FString& Msg, const FColor& Color = FColor::MakeRandomColor(), int32 InKey = -1)
+	{
+		if (GEngine) {
+			GEngine->AddOnScreenDebugMessage(InKey, 7.0f, Color, Msg);
+			UE_LOG(LogTemp,Warning,TEXT("%s"),*Msg)
+
+		}
+	}
+
+
+	void static Print(const FString& FloatTitle,float ValueToPrint,int32 InKey=-1,const FColor& Color = FColor::MakeRandomColor())
+	{
+		if (GEngine)
+		{
+			const FString FloatMSG= FloatTitle+TEXT(": ")+FString::SanitizeFloat(ValueToPrint);
+			GEngine->AddOnScreenDebugMessage(InKey, 7.0f, Color, FloatMSG);
+			UE_LOG(LogTemp,Warning,TEXT("%s"),*FloatMSG)
+		}
+	}
+}

@@ -1,0 +1,17 @@
+Binaries
+DerivedDataCache
+Intermediate
+Saved
+Build
+Content/Maps/AdvancedVillagePack_Showcase_BuiltData.uasset
+
+.vscode
+.vs
+*.VC.db
+*.opensdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+
